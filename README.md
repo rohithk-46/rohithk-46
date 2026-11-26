@@ -38,11 +38,11 @@ class Rohith:
 
         self.skills = [
             "Python", "HTML", "CSS",
-            "JavaScript", "MySQL", "Git", "GitHub"
+            "JavaScript", "React.Js", "MySQL", "Git", "GitHub"
         ]
 
         self.learning = [
-            "Django", "Flask",
+            "Django", "Flask", "Python",
             "Machine Learning", "Cloud Computing"
         ]
 
