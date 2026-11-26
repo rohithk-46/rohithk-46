@@ -1,3 +1,7 @@
+ <div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1D4ED8,100:4F8FFF&height=180&section=header&text=Welcome%20To%20My%20Coding%20Space&fontSize=35&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Think%20%E2%80%A2%20Code%20%E2%80%A2%20Debug%20%E2%80%A2%20Improve%20%E2%80%A2%20Repeat&descSize=15&descAlignY=60"/>
+
 <div align="center">
   
 <h3>Hi 👋, I'm Rohith K</h3>
